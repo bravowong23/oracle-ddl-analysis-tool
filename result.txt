@@ -1,0 +1,23 @@
+Object Type: PROCEDURE 
+Object Schema: HR 
+Object Name: SECURE_DML 
+===========================================================
+
+Object Type: PROCEDURE 
+Object Schema: HR 
+Object Name: ADD_JOB_HISTORY 
+===========================================================
+TABLE			HR.JOB_HISTORY
+
+Object Type: VIEW 
+Object Schema: HR 
+Object Name: EMP_DETAILS_VIEW 
+===========================================================
+TABLE			HR.LOCATIONS
+TABLE			HR.COUNTRIES
+TABLE			HR.DEPARTMENTS
+TABLE			HR.JOBS
+TABLE			HR.EMPLOYEES
+TABLE			HR.REGIONS
+
+========================END OF FILE========================
